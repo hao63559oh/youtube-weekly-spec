@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-11-21T20:45:28Z",
+  "updatedAt": "2026-11-28T22:00:00Z",
   "weeks": [
+    {
+      "week": "2026-W48",
+      "count": 36,
+      "generatedAt": "2026-11-28T22:00:00Z"
+    },
     {
       "week": "2026-W47",
       "count": 39,
